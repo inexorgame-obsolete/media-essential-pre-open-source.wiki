@@ -129,7 +129,7 @@ mpsp9c | MitaMAN | ? | no
 neondevastation | - | - | no
 neonpanic | - | - | no
 nevil_c | Nieb | - | no
-nitro | Fatum | - | yes?
+nitro | Fatum | - | yes
 nmp4 | Nieb | - | no
 nmp8 | Nieb | - | no
 nmp9 | Nieb | - | no
@@ -142,7 +142,7 @@ orion | - | - | no
 osiris | - | - | no
 ot | Nieb & ot4ku | - | yes
 outpost | rabe | If you want to use work with/on this map, just ask me, before doing so. | no
-paradigm | Kaiser | - | yes?
+paradigm | Kaiser | - | yes
 park | Nieb, Destroyer, MisanthropX & Viruz | - | yes
 pgdm | - | - | no
 ph-capture | Philipp | - | no
@@ -152,7 +152,7 @@ platform_demo | - | - | no
 powerplant | Drakker | Free to distribute unmodifed as you see fit, as long as this file is packaged along with the map | no
 recovery | ? | - | yes
 redemption | Kaiser | - | yes
-refuge | ? | - | yes?
+refuge | ? | - | no
 reissen | SATAN!!! | Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License | yes
 relic | LordCube | - | no
 renegade | Doko, MisanthropX & Nieb | - | no
@@ -193,10 +193,10 @@ tortuga | ? | - | no
 tumwalk | ? | - | no
 turbine | Nieb, eihrul, blahville, viruz | - | yes
 turbulence | miscreant | - | no
-twinforts | RaZgRiZ | - | yes?
+twinforts | RaZgRiZ | - | no
 urban_c | ? | - | no
 valhalla | ? | - | no
 venice | GARCiA | - | no
 wake5 | ? | - | no
-wdcd | ? | - | yes?
+wdcd | ? | - | no
 xenon | ? | - | no
