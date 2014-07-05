@@ -1,6 +1,202 @@
 A chart of maps that are shipped with sauerbraten and should be redistributed
+Please vote or modify the map importance as well as complete missing information’s.
 
 map name     | author        | license       | important for release
 ------------ | ------------- | ------------- | ---------------------
 aard3c       | -             | -             | yes
 abbey        | viruz         | -             | yes
+academy      | Nieb & makkE  | -             | yes
+akaritori    | BlikjeBier    | NC            | no
+akroseum     | shmutzwurst   | -             | no
+alithia      | Apollo        | -             | no 
+alloy        | KI113R, Redon, & SkiingPenguins | - | no
+aqueducts    | -             | -             | no
+arabic       | -             | -             | no
+arbana       | t-chen        | -             | no
+asgard       | Meister & fatum | -           | no
+asteroids    | Blindabuser   | Attribution-NonCommercial-ShareAlike 2.5 | yes
+authentic    | Jonlimle & Nieb | -           | yes
+autumn       | Nieb          | -             | no
+bad_moon     | Fatum         | -             | no
+berlin_wall  | shmutzwurst   | -             | no
+box_demo     | -             | -             | no
+bt_falls     | Nieb          | -             | yes
+bvdm_01      | SuperMan      | -             | no
+campo        | 
+canyon
+capture_night
+caribbean
+castle_trap
+catch22
+c_egypt
+collusion
+complex
+core_refuge
+core_transfer
+corruption
+curvedm
+curvy_castle
+c_valley
+cwcastle
+damnation
+darkdeath
+deathtek
+depot
+desecration
+dirtndust
+DM_BS1
+dock
+donya
+door_demo
+douze
+duel7
+duel8
+dune
+duomo
+dust2
+elegy
+eternal_valley
+europium
+evilness
+face-capture
+fanatic_quake
+fb_capture
+fc3
+fc4
+fc5
+firstevermap
+flagstone
+force
+forge
+forgotten
+fragplaza
+frostbyte
+frozen
+fury
+garden
+guacamole
+gubo
+hades
+hallo
+hashi
+haste
+hidden
+hog2
+industry
+infamy
+injustice
+island
+justice
+kalking1
+katrez_d
+kffa
+killcore3
+killfactory
+kmap5
+konkuri-to
+kopenhagen
+k_rpg1
+ksauer1
+ladder
+l_ctf
+legazzo
+level9
+lostinspace
+lost
+mach2
+masdm
+mbt10
+mbt12
+mbt1
+mbt2
+mbt4
+mbt9
+memento
+mercury
+metl2
+metl3
+metl4
+mill
+monastery
+moonlite
+mpsp10
+mpsp6a
+mpsp6b
+mpsp6c
+mpsp9a
+mpsp9b
+mpsp9c
+neondevastation
+neonpanic
+nevil_c
+nitro
+nmp4
+nmp8
+nmp9
+nucleus
+oasis
+oddworld
+ogrosupply
+orbe
+orion
+osiris
+ot
+outpost
+paradigm
+park
+pgdm
+ph-capture
+phosgene
+pitch_black
+platform_demo
+powerplant
+recovery
+redemption
+refuge
+reissen
+relic
+renegade
+river_c
+rm5
+roughinery
+rpg_01
+ruby
+ruine
+sacrifice
+sauerbraten
+sauerstruck
+sdm1
+secondevermap
+serenity
+shadowed
+shindou
+shinmei1
+shipwreck
+shiva
+siberia
+simplicity
+skrdm1
+snapper_rocks
+spcr
+spiralz
+stemple
+subterra
+suburb
+tartech
+teahupoo
+tejen
+tempest
+thetowers
+thor
+torment
+tortuga
+tumwalk
+turbine
+turbulence
+twinforts
+urban_c
+valhalla
+venice
+wake5
+wdcd
+xenon
