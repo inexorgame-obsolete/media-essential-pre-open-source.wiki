@@ -26,7 +26,7 @@ campo        | -             | -             | yes
 canyon       | Gilt          | -             | no
 capture_night | TUX          | -             | yes
 caribbean    | t-chen        | -             | no
-castle_trap  | -             | -             | no
+castle_trap  | Fanatic       | -             | no
 catch22      | sinsch        | -             | no
 c_egypt      | Redon         | -             | no
 collusion    | -             | -             | no
@@ -39,9 +39,9 @@ curvy_castle | Jonlimle, Nieb, Razgriz | -   | no
 c_valley     | Nieb, Wa! & Zorro | -         | no
 cwcastle     | Unknown       | -             | no
 damnation    | Majikal       | -             | no
-darkdeath    | 
-deathtek     | 
-depot        | 
+darkdeath    | - | - | no
+deathtek     | - | - | no
+depot        | - | - | no
 desecration  | KaiserTodretter
 dirtndust    | 
 DM_BS1
