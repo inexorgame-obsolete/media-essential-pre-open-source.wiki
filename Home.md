@@ -22,15 +22,15 @@ berlin_wall  | shmutzwurst   | -             | no
 box_demo     | -             | -             | no
 bt_falls     | Nieb          | -             | yes
 bvdm_01      | SuperMan      | -             | no
-campo        | 
-canyon
-capture_night
-caribbean
-castle_trap
-catch22
-c_egypt
-collusion
-complex
+campo        | -             | -             | yes
+canyon       | Gilt          | -             | no
+capture_night | TUX          | -             | yes
+caribbean    | t-chen        | -             | no
+castle_trap  | -             | -             | no
+catch22      | sinsch        | -             | no
+c_egypt      | Redon         | -             | no
+collusion    | -             | -             | no
+complex      | Destroyer & Nieb | -          | yes
 core_refuge
 core_transfer
 corruption
