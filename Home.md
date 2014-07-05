@@ -92,19 +92,19 @@ katrez_d | RatBoy | NC | no
 kffa | Kal | - | no
 killcore3 | KI113R and Redon | Creative Commons BY-NC-SA | no
 killfactory | Kurtis84 | BY NC SA | no
-kmap5 | 
-konkuri-to
-kopenhagen
+kmap5 | - | - | no
+konkuri-to | BlikjeBier | NC | no
+kopenhagen | cm|CubicMatter | - | no
 k_rpg1 | Kurtis84 | BY NC SA | no
 ksauer1 | Kurtis84 | BY NC SA | no
-ladder
-l_ctf
-legazzo
-level9
-lostinspace
-lost
-mach2
-masdm
+ladder | - | - | no
+l_ctf | THEtarget | - | yes
+legazzo | - | - | yes
+level9 | - | - | no
+lostinspace | - | - | no
+lost | - | - | no
+mach2 | - | - | no
+masdm | cm|CubicMatter | Attribution-NonCommercial-ShareAlike 3.0 Unported License. | no
 mbt10
 mbt12
 mbt1
