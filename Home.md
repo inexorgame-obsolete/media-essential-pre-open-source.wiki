@@ -38,7 +38,7 @@ curvedm      | Kurtis84      | BY NC SA      | no
 curvy_castle | Jonlimle, Nieb, Razgriz | -   | no
 c_valley     | Nieb, Wa! & Zorro | -         | no
 cwcastle     | Unknown       | -             | no
-damnation    | Majikal       | -             | no
+damnation    | Majikal       | -             | yes
 darkdeath    | - | - | no
 deathtek     | - | - | no
 depot        | - | - | no
