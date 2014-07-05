@@ -62,25 +62,25 @@ face-capture | Sparr | - | yes
 fanatic_quake | Fanatic | - | no
 fb_capture | - | - | no
 fc3 | Blindabuser | Attribution-NonCommercial-ShareAlike 2.5 | no
-fc4
-fc5 |
-firstevermap
-flagstone
-force
-forge
-forgotten
-fragplaza
-frostbyte
-frozen
-fury
-garden
-guacamole
-gubo
-hades
-hallo
-hashi
-haste
-hidden
+fc4 | ? | - | no
+fc5 | Blindabuser and PainKillAH | Attribution-Noncommercial-Share Alike 3.0 Unported | no
+firstevermap | apsR`r | - | no
+flagstone | Nieb & eihrul | - | no
+force | Ardelico, Hewho and Suicizer | - | no
+forge | mIscreant | Creative Commons BY-NC | yes
+forgotten | t-chen | - | yes
+fragplaza | - | - | no
+frostbyte | BlikjeBier | NC | no
+frozen | - | - | yes
+fury | - | - | no
+garden | Nieb, RaZgRiZ, SirAlex, Windecker | - | no
+guacamole | KKK/// | - | no
+gubo | - | - | no
+hades | Kaiser | - | yes
+hallo | Nieb | - | no
+hashi | Nieb, Chris_0076 & SomeDude | - | no
+haste | - | - | yes
+hidden | flubz0r | CC-BY-NC | no
 hog2
 industry
 infamy
