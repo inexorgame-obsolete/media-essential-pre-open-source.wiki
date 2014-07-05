@@ -62,7 +62,7 @@ face-capture | Sparr | - | yes
 fanatic_quake | Fanatic | - | no
 fb_capture | Kurtis84 | BY NC SA | no
 fc3 | Blindabuser | Attribution-NonCommercial-ShareAlike 2.5 | no
-fc4 | ? | - | no
+fc4 | Blindabuser and PainKillAH | Attribution-NonCommercial-ShareAlike 2.5 | no
 fc5 | Blindabuser and PainKillAH | Attribution-Noncommercial-Share Alike 3.0 Unported | no
 firstevermap | apsR`r | - | no
 flagstone | Nieb & eihrul | - | no
@@ -112,40 +112,41 @@ mbt2 | t-chen | - | no
 mbt4 | t-chen | - | no
 mbt9 | t-chen | - | no
 memento | Redon | - | yes
-mercury | mIscreant | - | yes
+mercury | mIscreant | - | no
 metl2 | metlslime | - | no
 metl3 | metlslime | - | no
 metl4 | metlslime | - | no
 mill | RaZgRiZ | - | no
 monastery | - | - | no
 moonlite | Kurtis84 | BY NC SA | no
-mpsp10
-mpsp6a
-mpsp6b
-mpsp6c
-mpsp9a
-mpsp9b
-mpsp9c
-neondevastation
-neonpanic
-nevil_c
-nitro
-nmp4
-nmp8
-nmp9
-nucleus
-oasis
-oddworld
-ogrosupply
-orbe
-orion
-osiris
-ot
-outpost
-paradigm
-park
-pgdm
-ph-capture
+mpsp10 | MitaMAN | not outside of sauerbraten | no
+mpsp6a | MitaMAN | ? | no
+mpsp6b | MitaMAN | ? | no
+mpsp6c | MitaMAN | ? | no
+mpsp9a | MitaMAN | ? | no
+mpsp9b | MitaMAN | ? | no
+mpsp9c | MitaMAN | ? | no
+neondevastation | - | - | no
+neonpanic | - | - | no
+nevil_c | Nieb | - | no
+nitro | Fatum | - | yes?
+nmp4 | Nieb | - | no
+nmp8 | Nieb | - | no
+nmp9 | Nieb | - | no
+nucleus | - | - | no
+oasis | - | - | no
+oddworld | - | - | no
+ogrosupply | Drakker |  Free to distribute unmodifed as you see fit, as long as this file is packaged along with the map | no
+orbe | - | - | no
+orion | - | - | no
+osiris | - | - | no
+ot | Nieb & ot4ku | - | yes
+outpost | rabe | If you want to use work with/on this map, just ask me, before doing so.
+| no
+paradigm | Kaiser | - | yes?
+park | Nieb, Destroyer, MisanthropX & Viruz | - | yes
+pgdm | - | - | no
+ph-capture | 
 phosgene
 pitch_black
 platform_demo
