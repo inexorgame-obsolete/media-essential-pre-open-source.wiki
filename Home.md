@@ -31,12 +31,12 @@ catch22      | sinsch        | -             | no
 c_egypt      | Redon         | -             | no
 collusion    | -             | -             | no
 complex      | Destroyer & Nieb | -          | yes
-core_refuge
-core_transfer
-corruption
-curvedm
-curvy_castle
-c_valley
+core_refuge  | Kretren       | -             | no
+core_transfer | Kretren      | BY NC SA      | no
+corruption   | Kaiser        | -             | no
+curvedm      | -             | -             | no
+curvy_castle | Jonlimle, Nieb, Razgriz | -   | no
+c_valley     | Nieb, Wa! & Zorro | -         | no
 cwcastle
 damnation
 darkdeath
