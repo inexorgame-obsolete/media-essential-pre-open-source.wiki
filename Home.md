@@ -56,14 +56,14 @@ duomo        | Mayhem and mIscreant | - | no
 dust2        | viruz | - | yes
 elegy        | - | - | no
 eternal_valley | Zeronic, HeWho, Cooper, and Eihrul | Attribution-NonCommercial-ShareAlike 3.0 Unported License. | no
-europium
-evilness
-face-capture
-fanatic_quake
-fb_capture
-fc3
+europium | - | - | no
+evilness | Suicizer | CC-BY-NC | no
+face-capture | Sparr | - | yes
+fanatic_quake | Fanatic | - | no
+fb_capture | - | - | no
+fc3 | Blindabuser | Attribution-NonCommercial-ShareAlike 2.5 | no
 fc4
-fc5
+fc5 |
 firstevermap
 flagstone
 force
