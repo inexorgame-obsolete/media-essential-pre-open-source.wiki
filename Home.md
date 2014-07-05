@@ -34,7 +34,7 @@ complex      | Destroyer & Nieb | -          | yes
 core_refuge  | Kretren       | -             | no
 core_transfer | Kretren      | BY NC SA      | no
 corruption   | Kaiser        | -             | no
-curvedm      | -             | -             | no
+curvedm      | Kurtis84      | BY NC SA      | no
 curvy_castle | Jonlimle, Nieb, Razgriz | -   | no
 c_valley     | Nieb, Wa! & Zorro | -         | no
 cwcastle     | Unknown       | -             | no
@@ -48,7 +48,7 @@ DM_BS1       | BlikjeBier | NC | no
 dock         | Destroyer | - | no
 donya        | b4IkLu and Chris_0076 | - | no
 door_demo    | - | - | no
-douze        | makkE and stanze | only with sauerbraten | no
+douze        | makkE and stanze | only with sauerbraten | yes
 duel7        | t-chen | - | no
 duel8        | -      | - | no
 dune         | - | - | no
@@ -60,7 +60,7 @@ europium | - | - | no
 evilness | Suicizer | CC-BY-NC | no
 face-capture | Sparr | - | yes
 fanatic_quake | Fanatic | - | no
-fb_capture | - | - | no
+fb_capture | Kurtis84 | BY NC SA | no
 fc3 | Blindabuser | Attribution-NonCommercial-ShareAlike 2.5 | no
 fc4 | ? | - | no
 fc5 | Blindabuser and PainKillAH | Attribution-Noncommercial-Share Alike 3.0 Unported | no
@@ -81,22 +81,22 @@ hallo | Nieb | - | no
 hashi | Nieb, Chris_0076 & SomeDude | - | no
 haste | - | - | yes
 hidden | flubz0r | CC-BY-NC | no
-hog2
-industry
-infamy
-injustice
-island
-justice
-kalking1
-katrez_d
-kffa
-killcore3
-killfactory
-kmap5
+hog2 | KillHour | - | no
+industry | - | - | no
+infamy | Kaiser | - | no
+injustice | ? | - | no
+island | Destroyer & Nieb | - | no
+justice | Nieb & Geartrooper | - | no
+kalking1 | Kal and DairyKing | - | no
+katrez_d | RatBoy | NC | no
+kffa | Kal | - | no
+killcore3 | KI113R and Redon | Creative Commons BY-NC-SA | no
+killfactory | Kurtis84 | BY NC SA | no
+kmap5 | 
 konkuri-to
 kopenhagen
-k_rpg1
-ksauer1
+k_rpg1 | Kurtis84 | BY NC SA | no
+ksauer1 | Kurtis84 | BY NC SA | no
 ladder
 l_ctf
 legazzo
@@ -118,7 +118,7 @@ metl3
 metl4
 mill
 monastery
-moonlite
+moonlite | Kurtis84 | BY NC SA | no
 mpsp10
 mpsp6a
 mpsp6b
