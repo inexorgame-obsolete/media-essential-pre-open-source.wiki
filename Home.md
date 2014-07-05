@@ -37,8 +37,8 @@ corruption   | Kaiser        | -             | no
 curvedm      | -             | -             | no
 curvy_castle | Jonlimle, Nieb, Razgriz | -   | no
 c_valley     | Nieb, Wa! & Zorro | -         | no
-cwcastle
-damnation
+cwcastle     | Unknown       | -             | no
+damnation    | Majikal       | -             | no
 darkdeath
 deathtek
 depot
