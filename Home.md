@@ -94,7 +94,7 @@ killcore3 | KI113R and Redon | Creative Commons BY-NC-SA | no
 killfactory | Kurtis84 | BY NC SA | no
 kmap5 | - | - | no
 konkuri-to | BlikjeBier | NC | no
-kopenhagen | cm|CubicMatter | - | no
+kopenhagen | CubicMatter | - | no
 k_rpg1 | Kurtis84 | BY NC SA | no
 ksauer1 | Kurtis84 | BY NC SA | no
 ladder | - | - | no
@@ -104,20 +104,20 @@ level9 | - | - | no
 lostinspace | - | - | no
 lost | - | - | no
 mach2 | - | - | no
-masdm | cm|CubicMatter | Attribution-NonCommercial-ShareAlike 3.0 Unported License. | no
-mbt10
-mbt12
-mbt1
-mbt2
-mbt4
-mbt9
-memento
-mercury
-metl2
-metl3
-metl4
-mill
-monastery
+masdm | CubicMatter | Attribution-NonCommercial-ShareAlike 3.0 Unported License. | no
+mbt10 | t-chen | - | no
+mbt12 | t-chen and RaZgRiZ | - | no
+mbt1 | t-chen | - | no
+mbt2 | t-chen | - | no
+mbt4 | t-chen | - | no
+mbt9 | t-chen | - | no
+memento | Redon | - | yes
+mercury | mIscreant | - | yes
+metl2 | metlslime | - | no
+metl3 | metlslime | - | no
+metl4 | metlslime | - | no
+mill | RaZgRiZ | - | no
+monastery | - | - | no
 moonlite | Kurtis84 | BY NC SA | no
 mpsp10
 mpsp6a
