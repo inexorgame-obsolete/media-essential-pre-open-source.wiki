@@ -39,11 +39,11 @@ curvy_castle | Jonlimle, Nieb, Razgriz | -   | no
 c_valley     | Nieb, Wa! & Zorro | -         | no
 cwcastle     | Unknown       | -             | no
 damnation    | Majikal       | -             | no
-darkdeath
-deathtek
-depot
-desecration
-dirtndust
+darkdeath    | 
+deathtek     | 
+depot        | 
+desecration  | KaiserTodretter
+dirtndust    | 
 DM_BS1
 dock
 donya
