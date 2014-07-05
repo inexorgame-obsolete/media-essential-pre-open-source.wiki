@@ -141,63 +141,62 @@ orbe | - | - | no
 orion | - | - | no
 osiris | - | - | no
 ot | Nieb & ot4ku | - | yes
-outpost | rabe | If you want to use work with/on this map, just ask me, before doing so.
-| no
+outpost | rabe | If you want to use work with/on this map, just ask me, before doing so. | no
 paradigm | Kaiser | - | yes?
 park | Nieb, Destroyer, MisanthropX & Viruz | - | yes
 pgdm | - | - | no
-ph-capture | 
-phosgene
-pitch_black
-platform_demo
-powerplant
-recovery
-redemption
-refuge
-reissen
-relic
-renegade
-river_c
-rm5
-roughinery
-rpg_01
-ruby
-ruine
-sacrifice
-sauerbraten
-sauerstruck
-sdm1
-secondevermap
-serenity
-shadowed
-shindou
-shinmei1
-shipwreck
-shiva
-siberia
-simplicity
-skrdm1
-snapper_rocks
-spcr
-spiralz
-stemple
-subterra
-suburb
-tartech
-teahupoo
-tejen
-tempest
-thetowers
-thor
-torment
-tortuga
-tumwalk
-turbine
-turbulence
-twinforts
-urban_c
-valhalla
-venice
-wake5
-wdcd
-xenon
+ph-capture | Philipp | - | no
+phosgene | Philipp | - | no
+pitch_black | Justin | - | no
+platform_demo | - | - | no
+powerplant | Drakker | Free to distribute unmodifed as you see fit, as long as this file is packaged along with the map | no
+recovery | ? | - | yes
+redemption | Kaiser | - | yes
+refuge | ? | - | yes?
+reissen | SATAN!!! | Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License | yes
+relic | LordCube | - | no
+renegade | Doko, MisanthropX & Nieb | - | no
+river_c | ? | - | no
+rm5 | ? | - | no
+roughinery | - | - | no
+rpg_01 | Unknown | - | no
+ruby | Gilt | - | no
+ruine | ? | - | no
+sacrifice | Drakker | Free to distribute unmodifed as you see fit, as long as this file is packaged along with the map | no
+sauerbraten | - | - | no
+sauerstruck | ? | - | no
+sdm1 | ? | - | no
+secondevermap | - | - | no
+serenity | Kaiser | - | no
+shadowed | ? | NC | no
+shindou | BlikjeBier | NC | no
+shinmei1 | - | - | no
+shipwreck | Nieb | - | no
+shiva | ? | - | no
+siberia | Majikal | - | yes
+simplicity | t-chen | - | no
+skrdm1 | Skur | CC BY-NC-SA 3.0 | no
+snapper_rocks | ? | - | no
+spcr | ? | - | no
+spiralz | ? | - | no
+stemple | Lazy | - | no
+subterra | ? | - | no
+suburb | vaQ'-clan | - | no
+tartech | ? | - | no
+teahupoo | ? | - | no
+tejen | Mayhem | - | yes
+tempest | ? | - | no
+thetowers | ? | - | no
+thor | Unknown | - | no
+torment | Majikal | - | no
+tortuga | ? | - | no
+tumwalk | ? | - | no
+turbine | Nieb, eihrul, blahville, viruz | - | yes
+turbulence | miscreant | - | no
+twinforts | RaZgRiZ | - | yes?
+urban_c | ? | - | no
+valhalla | ? | - | no
+venice | GARCiA | - | no
+wake5 | ? | - | no
+wdcd | ? | - | yes?
+xenon | ? | - | no
