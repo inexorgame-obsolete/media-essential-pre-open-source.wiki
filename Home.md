@@ -1,4 +1,4 @@
-A chart of maps that are shipped with sauerbraten and should be redistributed
+A chart of maps that are shipped with sauerbraten and should be redistributed.  
 Please vote or modify the map importance as well as complete missing information’s.
 
 map name     | author        | license       | important for release
@@ -42,20 +42,20 @@ damnation    | Majikal       | -             | no
 darkdeath    | - | - | no
 deathtek     | - | - | no
 depot        | - | - | no
-desecration  | KaiserTodretter
-dirtndust    | 
-DM_BS1
-dock
-donya
-door_demo
-douze
-duel7
-duel8
-dune
-duomo
-dust2
-elegy
-eternal_valley
+desecration  | KaiserTodretter | - | yes
+dirtndust    | - | - | no
+DM_BS1       | BlikjeBier | NC | no
+dock         | Destroyer | - | no
+donya        | b4IkLu and Chris_0076 | - | no
+door_demo    | - | - | no
+douze        | makkE and stanze | only with sauerbraten | no
+duel7        | t-chen | - | no
+duel8        | -      | - | no
+dune         | - | - | no
+duomo        | Mayhem and mIscreant | - | no
+dust2        | viruz | - | yes
+elegy        | - | - | no
+eternal_valley | Zeronic, HeWho, Cooper, and Eihrul | Attribution-NonCommercial-ShareAlike 3.0 Unported License. | no
 europium
 evilness
 face-capture
