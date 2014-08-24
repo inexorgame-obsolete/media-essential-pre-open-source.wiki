@@ -7,14 +7,14 @@ aard3c       | -             | -             | yes
 abbey        | viruz         | -             | yes
 academy      | Nieb & makkE  | -             | yes
 akaritori    | BlikjeBier    | NC            | no
-akroseum     | shmutzwurst   | -             | no
+akroseum     | shmutzwurst   | -             | yes
 alithia      | Apollo        | -             | no 
 alloy        | KI113R, Redon, & SkiingPenguins | - | no
 aqueducts    | -             | -             | no
 arabic       | -             | -             | no
 arbana       | t-chen        | -             | no
 asgard       | Meister & fatum | -           | no
-asteroids    | Blindabuser   | Attribution-NonCommercial-ShareAlike 2.5 | yes
+asteroids    | Blindabuser   | Attribution-NonCommercial-ShareAlike 2.5 | no
 authentic    | Jonlimle & Nieb | -           | yes
 autumn       | Nieb          | -             | no
 bad_moon     | Fatum         | -             | no
@@ -56,7 +56,7 @@ duomo        | Mayhem and mIscreant | - | no
 dust2        | viruz | - | yes
 elegy        | - | - | no
 eternal_valley | Zeronic, HeWho, Cooper, and Eihrul | Attribution-NonCommercial-ShareAlike 3.0 Unported License. | no
-europium | - | - | no
+europium | - | - | yes
 evilness | Suicizer | CC-BY-NC | no
 face-capture | Sparr | - | yes
 fanatic_quake | Fanatic | - | no
@@ -76,7 +76,7 @@ fury | - | - | no
 garden | Nieb, RaZgRiZ, SirAlex, Windecker | - | no
 guacamole | KKK/// | - | no
 gubo | - | - | no
-hades | Kaiser | - | yes
+hades | Kaiser | - | no
 hallo | Nieb | - | no
 hashi | Nieb, Chris_0076 & SomeDude | - | no
 haste | - | - | yes
@@ -89,7 +89,7 @@ island | Destroyer & Nieb | - | no
 justice | Nieb & Geartrooper | - | no
 kalking1 | Kal and DairyKing | - | no
 katrez_d | RatBoy | NC | no
-kffa | Kal | - | no
+kffa | Kal | - | yes
 killcore3 | KI113R and Redon | Creative Commons BY-NC-SA | no
 killfactory | Kurtis84 | BY NC SA | no
 kmap5 | - | - | no
@@ -142,7 +142,7 @@ orion | - | - | no
 osiris | - | - | no
 ot | Nieb & ot4ku | - | yes
 outpost | rabe | If you want to use work with/on this map, just ask me, before doing so. | no
-paradigm | Kaiser | - | yes
+paradigm | Kaiser | - | no
 park | Nieb, Destroyer, MisanthropX & Viruz | - | yes
 pgdm | - | - | no
 ph-capture | Philipp | - | no
@@ -153,7 +153,7 @@ powerplant | Drakker | Free to distribute unmodifed as you see fit, as long as t
 recovery | ? | - | yes
 redemption | Kaiser | - | yes
 refuge | ? | - | no
-reissen | SATAN!!! | Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 United States License | yes
+reissen | SATAN!!! | CC Attribution-NC-No Derivative Works 3.0 US License | yes
 relic | LordCube | - | no
 renegade | Doko, MisanthropX & Nieb | - | no
 river_c | ? | - | no
@@ -173,7 +173,7 @@ shindou | BlikjeBier | NC | no
 shinmei1 | - | - | no
 shipwreck | Nieb | - | no
 shiva | ? | - | no
-siberia | Majikal | - | yes
+siberia | Majikal | - | no
 simplicity | t-chen | - | no
 skrdm1 | Skur | CC BY-NC-SA 3.0 | no
 snapper_rocks | ? | - | no
@@ -196,7 +196,7 @@ turbulence | miscreant | - | no
 twinforts | RaZgRiZ | - | no
 urban_c | ? | - | no
 valhalla | ? | - | no
-venice | GARCiA | - | no
+venice | GARCiA | - | yes
 wake5 | ? | - | no
 wdcd | ? | - | no
 xenon | ? | - | no
