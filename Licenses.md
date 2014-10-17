@@ -1,0 +1,26 @@
+A big problem we had to deal with when forking off Sauerbraten has been licensing. Due to imprecise licensing we were in need to throw all existing work aboard and take off. This is why we decided to introduce a strict guideline as following.
+
+In general we accept every wide acknowledged license, which allows to share, modify, share the modified work, make commercial use or any combination of these. In following you see a list of licenses we accept and below a list of licenses we don't, if you can't find a license in these lists and still unsure, don't hesitate to ask us about it.
+
+## Licenses we accepting:
+license name     | sauerfork recommendation  | FSF | Fedora | Debian | public domain alike | permissive | copyleft
+---------------- | ------------------------- | --- | ------ | ------ | ------------- | ---------- | --------
+CC-O 1.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | | 
+CC BY 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | | ✓ | 
+CC BY-SA 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | | | ✓
+ZLIB | ✓ | ✓ | ✓ | ✓ | | ✓ |
+MIT | | ✓ | ✓ | ✓ | | ✓ |
+GPLv2 or any later version | | ✓ | ✓ | ✓ | | | ✓
+
+### Why we don't recommend (but accepting) Public Domain
+[todo]
+
+## Licenses we don't accepting:
+
+license name     | share        | modify       | commerical   | FSF | Fedora | Debian
+-----------------| ------------ | ------------ | ------------ | --- | ------ | ------
+CC BY / CC BY-SA below v3.0 |  |  |  | ? | ? | ⨯
+CC BY-ND any version | | ⨯ | | ⨯ | ⨯ | ⨯
+CC BY-NC any version | | | ⨯ | ⨯ | ⨯ | ⨯
+CC BY-NC-SA any version | | | ⨯ | ⨯ | ⨯ | ⨯
+CC BY-NC-ND any version | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
