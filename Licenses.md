@@ -7,7 +7,7 @@ In general we accept every wide acknowledged license, which allows to share, mod
 
 [1]: Open Definition (= OD) concentrate itself only on data and content. So OD don't recommend nor reject licenses which aren't meant for content/data in the first place. 
 
-license name     | our re. | [FSF](https://www.gnu.org/licenses/license-list.en.html) re. | [OD](http://opendefinition.org/licenses/) re. | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) re. | [Debian](https://wiki.debian.org/DFSGLicenses) re. | public domain alike | permissive | copyleft
+license name     | our re. | [FSF](https://www.gnu.org/licenses/license-list.en.html) re. | [OD](http://opendefinition.org/licenses/) re. | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) re. | [Debian](https://wiki.debian.org/DFSGLicenses) re. | public domain alike | perm- issive | copy- left
 ---------------- | --- | ------------------------- | --- | ------ | ------ | ------------- | ---------- | --------
 CC-O 1.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | | 
 CC BY 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | | ✓ | 
