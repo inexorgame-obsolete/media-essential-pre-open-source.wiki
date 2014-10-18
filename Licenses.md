@@ -3,7 +3,7 @@ A big problem we had to deal with when forking off Sauerbraten has been licensin
 In general we accept every wide acknowledged license, which allows to share, modify, share the modified work, make commercial use or any combination of these. In following you see a list of licenses we accept and below a list of licenses we don't, if you can't find a license in these lists and still unsure, don't hesitate to ask us about it.
 
 ## Licenses we accepting:
-license name     | sauerfork recommendation  | FSF | Fedora | Debian | public domain alike | permissive | copyleft
+license name     | our recommend- ation | [FSF](https://www.gnu.org/licenses/license-list.en.html) | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) | [Debian](https://wiki.debian.org/DFSGLicenses) | public domain alike | permissive | copyleft
 ---------------- | ------------------------- | --- | ------ | ------ | ------------- | ---------- | --------
 CC-O 1.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | | 
 CC BY 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | | ✓ | 
@@ -17,9 +17,9 @@ GPLv2 or any later version | | ✓ | ✓ | ✓ | | | ✓
 
 ## Licenses we don't accepting:
 
-license name     | share        | modify       | commerical   | FSF | Fedora | Debian
+license name     | share        | modify       | commerical   | [FSF](https://www.gnu.org/licenses/license-list.en.html) | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) | [Debian](https://wiki.debian.org/DFSGLicenses)
 -----------------| ------------ | ------------ | ------------ | --- | ------ | ------
-CC BY / CC BY-SA below v3.0 |  |  |  | ? | ? | ⨯
+CC BY / CC BY-SA below v3.0 |  |  |  | ? | | ⨯
 CC BY-ND any version | | ⨯ | | ⨯ | ⨯ | ⨯
 CC BY-NC any version | | | ⨯ | ⨯ | ⨯ | ⨯
 CC BY-NC-SA any version | | | ⨯ | ⨯ | ⨯ | ⨯
