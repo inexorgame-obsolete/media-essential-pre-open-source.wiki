@@ -3,37 +3,38 @@ A big problem we had to deal with when forking off Sauerbraten has been licensin
 In general we accept every wide acknowledged license, which allows to share, modify, share the modified work, make commercial use or any combination of these. In following you see a list of licenses we accept and below a list of licenses we don't, if you can't find a license in these lists and still unsure, don't hesitate to ask us about it.
 
 ## Licenses we accepting:
-**Note:** RE. = recommendation
+**Note:** re. = recommendation
 
-license name     | our RE. | [FSF](https://www.gnu.org/licenses/license-list.en.html) | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) | [Debian](https://wiki.debian.org/DFSGLicenses) | public domain alike | permissive | copyleft
----------------- | ------------------------- | --- | ------ | ------ | ------------- | ---------- | --------
-CC-O 1.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | | 
-CC BY 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | | ✓ | 
-CC BY-SA 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | | | ✓
-ZLIB | ✓ | ✓ | ✓ | ✓ | | ✓ |
-MIT | | ✓ | ✓ | ✓ | | ✓ |
-GPLv2 or any later version | | ✓ | ✓ | ✓ | | | ✓
+[1]: Open Definition (= OD) concentrate itself only on data and content. So OD don't recommend nor reject licenses which aren't meant for content/data in the first place. 
 
-### Why we don't recommend (but accepting) Public Domain
-[todo]
+license name     | our re. | [FSF](https://www.gnu.org/licenses/license-list.en.html) re. | [OD](http://opendefinition.org/licenses/) re. | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) re. | [Debian](https://wiki.debian.org/DFSGLicenses) re. | public domain alike | permissive | copyleft
+---------------- | --- | ------------------------- | --- | ------ | ------ | ------------- | ---------- | --------
+CC-O 1.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | | 
+CC BY 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | | ✓ | 
+CC BY-SA 3.0 or any later version | ✓ | ✓ | ✓ | ✓ | ✓ | | | ✓
+ZLIB | ✓ | ✓ | [1] | ✓ | ✓ | | ✓ |
+MIT | | ✓ | [1] | ✓ | ✓ | | ✓ |
+GPLv2 or any later version | | ✓ | [1] | ✓ | ✓ | | | ✓
 
-### What we dislike and decide from case to case
-[todo - licenses aiming at local law]
-
+### Why we don't recommend Public Domain
+The problem with Public Domain is that the definition is different from jurisdiction to jurisdiction, there isn't an international declaration. Also in some jurisdication it's very complicated til impossible to make your work Public Domain before your rights expire after the ordinary time. Instead of Public Domain we recommend using [CC-0 (Creative Commons Zero)](https://creativecommons.org/about/cc0). CC-0 is basically Public Domain + a license fallback if Public Domain isn't possible under special circumstances.
 
 
 ***
 
 ## Licenses we don't accepting:
 
-license name     | share        | modify       | commerical   | [FSF](https://www.gnu.org/licenses/license-list.en.html) | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) | [Debian](https://wiki.debian.org/DFSGLicenses)
------------------| ------------ | ------------ | ------------ | --- | ------ | ------
-CC BY / CC BY-SA below v3.0 |  |  |  | ? | | ⨯
-CC BY-ND any version | | ⨯ | | ⨯ | ⨯ | ⨯
-CC BY-NC any version | | | ⨯ | ⨯ | ⨯ | ⨯
-CC BY-NC-SA any version | | | ⨯ | ⨯ | ⨯ | ⨯
-CC BY-NC-ND any version | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
+license name     | share        | modify       | commerical   | [FSF](https://www.gnu.org/licenses/license-list.en.html) | [OD](http://opendefinition.org/licenses/)| [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) | [Debian](https://wiki.debian.org/DFSGLicenses)
+---------------- | ------------ | ------------ | ------------ | --- | --- | ------ | ------
+CC BY / CC BY-SA below v3.0 |  |  |  | ? | | | ⨯
+CC BY-ND any version | | ⨯ | | ⨯ | ⨯ | ⨯ | ⨯
+CC BY-NC any version | | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
+CC BY-NC-SA any version | | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
+CC BY-NC-ND any version | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
+
+### Licenses aiming at one special jurisdication
+We are going very likely to reject content which is licensed under the terms of a license which aims at one special jurisdication. We consider ourselves as an international community, moreover we define freedom as the freedom for everyone, everywhere. So please don't use such licenses which could cause troubles, e.g. all Creative Commons licenses before the 4.0 versions have [local derivations](https://en.wikipedia.org/wiki/Creative_Commons_jurisdiction_ports) for a lot of countries (e.g. [CC BY 3.0 DE](https://creativecommons.org/licenses/by/3.0/de/deed.en)). Starting with CC v4.0 there is only one international license to address this issue.
 
 ### Common mistakes:
-* missing version number of the license, e.g. "Creative Commons BY"
+* missing version number of the license (if exists), e.g. "Creative Commons BY"
 * missing full name of the license, e.g. "licensed under a Creative Commons license"
