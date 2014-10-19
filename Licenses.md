@@ -1,11 +1,11 @@
-A big problem we had to deal with when forking off Sauerbraten has been licensing. Due to imprecise licensing we were in need to throw all existing work aboard and take off. This is why we decided to introduce a strict guideline as following.
+A big problem we had to deal with when forking off Sauerbraten has been licensing. Due to imprecise licensing **of the content** we were in need to throw all existing work aboard and take off. This is why we decided to introduce a strict guideline as following.
 
 In general we accept every wide acknowledged license, which allows to share, modify, share the modified work, make commercial use or any combination of these. In following you see a list of licenses we accept and below a list of licenses we don't, if you can't find a license in these lists and still unsure, don't hesitate to ask us about it.
 
 ## Licenses we accepting:
 **Note:** re. = recommendation
 
-[1]: Open Definition (= OD) concentrates itself only on data and content. So OD don't recommend nor reject licenses which aren't meant for content/data in the first place. 
+[1]: Open Definition (= OD) concentrates itself only on data and content. So OD don't recommend nor reject licenses which weren't mean for content/data in the first place. 
 
 license name     | our re. | [FSF](https://www.gnu.org/licenses/license-list.en.html) re. | [OD](http://opendefinition.org/licenses/) re. | [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) re. | [Debian](https://wiki.debian.org/DFSGLicenses) re. | public domain alike | perm- issive | copy- left
 ---------------- | --- | ------------------------- | --- | ------ | ------ | ------------- | ---------- | --------
