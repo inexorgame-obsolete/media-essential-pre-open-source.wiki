@@ -19,6 +19,8 @@ GPLv2 or any later version | | ✓ | [1] | ✓ | ✓ | | | ✓
 ### Why we don't recommend Public Domain
 The problem with Public Domain is that the definition is different from jurisdiction to jurisdiction, there isn't an international declaration. Also in some jurisdication it's very complicated til impossible to make your work Public Domain before your rights expire after the ordinary time. Instead of Public Domain we recommend using [CC-0 (Creative Commons Zero)](https://creativecommons.org/about/cc0). CC-0 is basically Public Domain + a license fallback if Public Domain isn't possible under special circumstances.
 
+### "or any later version" phrase
+While some licenses, which have different versions, applys such a "or any later version" phrase via default, some of the licenses requires you explicit to mention "or any later version". E.g. the Creative Commons BY-SA >= 2.0 licenses have this phrase, so everybody is free to license derivations of "CC BY-SA 2.0 Generic" content under the terms of "CC BY-SA 4.0 International". Other licenses like the GNU GPL license requires you explicit to write "GPLv2 or any later version." We recommend for every license, which have or may have in the future more than one version, and which don't have via default such a phrase, do write it down on your own. This helps that content don't stuck with one ancient license forever, which could be incompatible with future law.
 
 ***
 
