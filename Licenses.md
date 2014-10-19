@@ -41,3 +41,9 @@ We are going very likely to reject content which is licensed under the terms of 
 ### Common mistakes:
 * missing version number of the license (if exists), e.g. "Creative Commons BY"
 * missing full name of the license, e.g. "licensed under a Creative Commons license"
+
+
+***
+
+##### Changelog
+19.10.2014: initial declaration
