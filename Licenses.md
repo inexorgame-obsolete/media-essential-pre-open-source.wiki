@@ -31,6 +31,7 @@ CC BY-ND any version | | ⨯ | | ⨯ | ⨯ | ⨯ | ⨯
 CC BY-NC any version | | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
 CC BY-NC-SA any version | | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
 CC BY-NC-ND any version | | ⨯ | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
+*no license at all* | ⨯ | ⨯ | ⨯ | ⨯ | ⨯ | ⨯ | ⨯
 
 ### Licenses aiming at one special jurisdication
 We are going very likely to reject content which is licensed under the terms of a license which aims at one special jurisdication. We consider ourselves as an international community, moreover we define freedom as the freedom for everyone, everywhere. So please don't use such licenses which could cause troubles, e.g. all Creative Commons licenses before the 4.0 versions have [local derivations](https://en.wikipedia.org/wiki/Creative_Commons_jurisdiction_ports) for a lot of countries (e.g. [CC BY 3.0 DE](https://creativecommons.org/licenses/by/3.0/de/deed.en)). Starting with CC v4.0 there is only one international license to address this issue.
