@@ -24,7 +24,7 @@ While some licenses, which have different versions, applys such an "or any later
 
 ***
 
-## Licenses we don't accepting:
+## Licenses we don't accept:
 
 license name     | share        | modify       | commerical   | [FSF](https://www.gnu.org/licenses/license-list.en.html) | [OD](http://opendefinition.org/licenses/)| [Fedora](https://fedoraproject.org/wiki/Licensing:Main?rd=Licensing#Content_Licenses) | [Debian](https://wiki.debian.org/DFSGLicenses)
 ---------------- | ------------ | ------------ | ------------ | --- | --- | ------ | ------
