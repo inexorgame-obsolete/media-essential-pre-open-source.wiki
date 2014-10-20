@@ -2,7 +2,7 @@ A big problem we had to deal with when forking off Sauerbraten has been licensin
 
 In general we accept every wide acknowledged license, which allows to share, modify, share the modified work, make commercial use or any combination of these. In following you see a list of licenses we accept and below a list of licenses we don't, if you can't find a license in these lists and still unsure, don't hesitate to ask us about it.
 
-## Licenses we accepting:
+## Licenses we are accepting:
 **Note:** re. = recommendation
 
 [1]: Open Definition (= OD) concentrates itself only on data and content. So OD don't recommend nor reject licenses which weren't mean for content/data in the first place. 
