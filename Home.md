@@ -1,1 +1,1 @@
-This is the wiki for anything related to the sauerfork **content**. If you are searching for a documentation of a feature or the source code itself, give [https://github.com/sauerbraten-fork/sauerbraten-fork/wiki](this a try).
+This is the wiki for anything related to the sauerfork **content**. If you are searching for a documentation of a feature or the source code itself, give [this a try](https://github.com/sauerbraten-fork/sauerbraten-fork/wiki).
