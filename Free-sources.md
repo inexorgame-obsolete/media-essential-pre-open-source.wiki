@@ -3,3 +3,4 @@ We're collecting here some sources, where you can get free stuff and which fits 
 * [Freesound.org](http://freesound.org) - Sounds
 * [Freezurbern.com](http://www.freezurbern.com/#skybox) - Skyboxes
 * [Opengameart.org](http://opengameart.org) - Icons, Sounds, Skyboxes, Textures...
+* [Sketchfab.com](https://sketchfab.com/models?features=downloadable) - Models
