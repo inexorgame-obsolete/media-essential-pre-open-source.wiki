@@ -1,6 +1,7 @@
-We're collecting here some sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please check it everytime at your own.
+We're collecting here some sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please **check it everytime at your own**.
 
 * [Freesound.org](http://freesound.org) - Sounds
 * [Freezurbern.com](http://www.freezurbern.com/#skybox) - Skyboxes
 * [Opengameart.org](http://opengameart.org) - Icons, Sounds, Skyboxes, Textures...
 * [Sketchfab.com](https://sketchfab.com/models?features=downloadable) - Models
+* [Incompetech.com](http://incompetech.com/music/royalty-free/index.html) - Music
