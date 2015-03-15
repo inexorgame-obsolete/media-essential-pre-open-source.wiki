@@ -6,4 +6,7 @@ We're collecting here some sources, where you can get free stuff and which fits 
 * [Sketchfab.com](https://sketchfab.com/models?features=downloadable) - Models
 * [Incompetech.com](http://incompetech.com/music/royalty-free/index.html) - Music
 * [evillair.net](http://evillair.net) - Textures
+* [blendswap.com](http://www.blendswap.com) - Models
+* [cloudkickermusic.com](http://cloudkickermusic.com) - Music
+
 
