@@ -9,4 +9,10 @@ We're collecting here some sources, where you can get free stuff and which fits 
 * [blendswap.com](http://www.blendswap.com) - Models
 * [cloudkickermusic.com](http://cloudkickermusic.com) - Music
 
+_____________________________
+
+**Tools, to generate content:**
+* [NeoTextureEdit](http://neotextureedit.sourceforge.net) - Create textures
+
+
 
