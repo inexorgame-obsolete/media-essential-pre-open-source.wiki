@@ -10,6 +10,7 @@ We're collecting here some sources, where you can get free stuff and which fits 
 * [cloudkickermusic.com](http://cloudkickermusic.com) - Music
 * [Google Fonts](http://www.google.com/fonts) - Fonts
 * [Jamendo](https://jamendo.com) - Music
+* [Nieb's Models](https://github.com/inexor-game/tesseract/tree/master/media/model/mapmodel/nieb) - Map models
 
 _____________________________
 
