@@ -1,7 +1,7 @@
 # Fonts
 
-* (Google Fonts)[http://www.google.com/fonts]
+* [ Google Fonts ]( http://www.google.com/fonts )
 
 # Music
 
-* (Jamendo)[https://jamendo.com]
+* [ Jamendo ]( https://jamendo.com )
