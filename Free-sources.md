@@ -12,6 +12,7 @@ We're collecting here some sources, where you can get free stuff and which fits 
 * [Google Fonts](http://www.google.com/fonts) - Fonts
 * [Jamendo](https://jamendo.com) - Music
 * [Nieb's Models](https://github.com/inexor-game/tesseract/tree/master/media/model/mapmodel/nieb) - Map models
+* Argofox on [SoundCloud](https://soundcloud.com/argofox) or [YouTube](https://www.youtube.com/user/MMMontageMusic) - Music
 
 _____________________________
 
