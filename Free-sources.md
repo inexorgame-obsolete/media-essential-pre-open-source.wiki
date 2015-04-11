@@ -18,6 +18,7 @@ _____________________________
 
 **Tools, to generate content:**
 * [NeoTextureEdit](http://neotextureedit.sourceforge.net) - Create textures
+* [GIMP](http://www.gimp.org/downloads/) - Free Photoshop alternative, create textures
 
 
 
