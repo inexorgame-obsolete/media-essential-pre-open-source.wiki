@@ -13,7 +13,6 @@ We're collecting here some sources, where you can get free stuff and which fits 
 * [Jamendo](https://jamendo.com) - Music
 * [Nieb's Models](https://github.com/inexor-game/tesseract/tree/master/media/model/mapmodel/nieb) - Map models
 * Argofox on [SoundCloud](https://soundcloud.com/argofox) or [YouTube](https://www.youtube.com/user/MMMontageMusic) - Music
-* [soundbible.com](http://soundbible.com/tags-gun.html) - Gun Sounds
 
 _____________________________
 
