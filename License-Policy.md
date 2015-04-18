@@ -41,7 +41,8 @@ We are very likely to reject content which is licensed under the terms of a lice
 ### Common mistakes:
 * missing version number of the license (if exists), e.g. "Creative Commons BY"
 * missing full name of the license, e.g. "licensed under a Creative Commons license"
-
+* mix between the short form and the complete name, e.g. "Creative Commons BY Attribution 4.0"
+* related to the short form of CC licenses: hyphen between "CC" and the first module, e.g. "CC-BY-SA 4.0"
 
 ***
 
