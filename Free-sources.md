@@ -1,5 +1,10 @@
 We're collecting here some sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please **check it everytime at your own**.
 
+Lists by the Inexor team
+========================
+
+* [Free maps on Quadropolis](https://etherpad.net/p/quadropolis-free-maps)
+
 * [Freesound.org](http://freesound.org) - Sounds
 * [Freezurbern.com](http://www.freezurbern.com/#skybox) - Skyboxes
 * [Opengameart.org](http://opengameart.org) - Icons, Sounds, Skyboxes, Textures...
