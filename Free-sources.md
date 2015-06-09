@@ -1,9 +1,12 @@
 We're collecting here some sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please **check it everytime at your own**.
 
-Lists by the Inexor team
+Lists written by the Inexor team
 ========================
 
 * [Free maps on Quadropolis](https://etherpad.net/p/quadropolis-free-maps)
+
+Free resources
+==============
 
 * [Freesound.org](http://freesound.org) - Sounds
 * [Freezurbern.com](http://www.freezurbern.com/#skybox) - Skyboxes
@@ -20,9 +23,10 @@ Lists by the Inexor team
 * [Blend Swap](http://www.blendswap.com) - Models
 * Argofox on [SoundCloud](https://soundcloud.com/argofox) or [YouTube](https://www.youtube.com/user/MMMontageMusic) - Music
 
-_____________________________
+Tools
+=====
 
-**Tools, to generate content:**
+* [AwesomeBump](https://github.com/kmkolasinski/AwesomeBump) - Create normal, specular, parallax maps
 * [Blender](https://www.blender.org) - Create models
 * [NeoTextureEdit](http://neotextureedit.sourceforge.net) - Create textures
 * [GIMP](http://www.gimp.org/downloads/) - Free Photoshop alternative, create textures
