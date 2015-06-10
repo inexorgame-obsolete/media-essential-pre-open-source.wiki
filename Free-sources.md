@@ -1,9 +1,9 @@
 We're collecting here some sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please **check it everytime at your own**.
 
 Lists written by the Inexor team
-========================
+---
 
-* [Free maps on Quadropolis](https://etherpad.net/p/quadropolis-free-maps)
+https://piratenpad.de/p/Inexor_Pads
 
 Free resources
 ==============
@@ -22,6 +22,7 @@ Free resources
 * [Nieb's Models](https://github.com/inexor-game/tesseract/tree/master/media/model/mapmodel/nieb) - Map models
 * [Blend Swap](http://www.blendswap.com) - Models
 * Argofox on [SoundCloud](https://soundcloud.com/argofox) or [YouTube](https://www.youtube.com/user/MMMontageMusic) - Music
+* [Reddit Gameassets] (https://www.reddit.com/r/gameassets) - All kind
 
 Tools
 =====
@@ -31,3 +32,6 @@ Tools
 * [NeoTextureEdit](http://neotextureedit.sourceforge.net) - Create textures
 * [GIMP](http://www.gimp.org/downloads/) - Free Photoshop alternative, create textures
 
+Other
+=====
+* [Reddit Gamedev](https://www.reddit.com/r/gamedev/) - Forum/Tutorials
