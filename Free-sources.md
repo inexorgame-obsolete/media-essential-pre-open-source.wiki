@@ -1,9 +1,4 @@
-We're collecting here some sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please **check it everytime at your own**.
-
-Lists written by the Inexor team
----
-
-https://piratenpad.de/p/Inexor_Pads
+We're collecting here some **content** sources, where you can get free stuff and which fits (mostly) our [license policy](License-Policy). However not all of the content of all of the sources does so, so please **check it everytime at your own**.
 
 Free resources
 ==============
@@ -27,6 +22,7 @@ Free resources
 Tools
 =====
 
+* [Audacity](http://audacityteam.org) - Edit audio files
 * [AwesomeBump](https://github.com/kmkolasinski/AwesomeBump) - Create normal, specular, parallax maps
 * [Blender](https://www.blender.org) - Create models
 * [NeoTextureEdit](http://neotextureedit.sourceforge.net) - Create textures
@@ -35,3 +31,4 @@ Tools
 Other
 =====
 * [Reddit Gamedev](https://www.reddit.com/r/gamedev/) - Forum/Tutorials
+* [Inexor Pads](https://piratenpad.de/p/Inexor_Pads)
