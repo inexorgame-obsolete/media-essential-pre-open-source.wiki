@@ -3,6 +3,7 @@ We're collecting here some **content** sources, where you can get free stuff and
 Free resources
 ==============
 
+* [Inexor/Hanni's Audioaugust](https://github.com/inexor-game/audioaugust) - Sounds
 * [Freesound.org](http://freesound.org) - Sounds
 * [Freezurbern.com](http://www.freezurbern.com/#skybox) - Skyboxes
 * [Opengameart.org](http://opengameart.org) - Icons, Sounds, Skyboxes, Textures...
