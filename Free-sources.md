@@ -20,6 +20,7 @@ Free resources
 * Argofox on [SoundCloud](https://soundcloud.com/argofox) or [YouTube](https://www.youtube.com/user/MMMontageMusic) - Music
 * [Reddit Gameassets] (https://www.reddit.com/r/gameassets) - All kind
 * [Sitters Electronics](http://md2.sitters-electronics.nl) - Models, Skyboxes, Sounds
+* [Nobiax Texture Pack](https://github.com/The-Yak/NobiaxTexturePack) - Textures
 
 Tools
 =====
