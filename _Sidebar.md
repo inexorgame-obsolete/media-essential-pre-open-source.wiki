@@ -2,7 +2,7 @@
 
 ### Policies
 
-[[License Policy]]
+[[License Policy]]  
 [[Code of Conduct]]
 
 ### Contribution
