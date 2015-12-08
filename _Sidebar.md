@@ -6,8 +6,9 @@
 [[Code of Conduct]]
 
 ### Contribution
-[[How to contribute content]]  
-[[Free sources]]  
+[[How to Contribute Content]]  
+[[Free Sources]]  
 
 ### Other
-[Source code wiki](https://github.com/inexor-game/code/wiki)  
+[Developer Wiki](https://github.com/inexor-game/code/wiki)  
+[Website](https://inexor.org)  
