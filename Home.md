@@ -1,1 +1,1 @@
-This is the wiki for anything related to the Inexor **content**. If you are searching for a documentation of a feature or the source code itself, give [this a try](https://github.com/inexor-game/code/wiki).
+[Have a look here](https://github.com/inexor-game/code/wiki).
